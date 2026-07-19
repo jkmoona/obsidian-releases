@@ -40850,5 +40850,12 @@
     "author": "ibarv",
     "description": "Implement multi-line selection via line-number regions. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ibarv/obsidian_line-multi-selector"
+  },
+  {
+  "id": "instagram-dm-inbox",
+  "name": "Instagram DM Inbox",
+  "author": "jkmoona",
+  "description": "Mirror your Instagram Business DMs into your Obsidian vault as notes and a Canvas thread graph.",
+  "repo": "jkmoona/obsidian-instagram-dm-inbox"
   }
 ]
